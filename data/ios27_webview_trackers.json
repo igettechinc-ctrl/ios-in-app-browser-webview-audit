@@ -1,0 +1,12 @@
+{
+  "dataset": "ios-in-app-browser-webview-audit",
+  "version": "1.0.0",
+  "updated": "2026-12-27",
+  "entries": [
+    {"platform": "Instagram", "ua_marker": "Instagram", "engine": "WKWebView", "click_ids": ["igshid", "fbclid"], "native_mitigation": "Open in Safari + Web/In-App Tracker Content Blocker"},
+    {"platform": "TikTok", "ua_marker": "Bytedance|TikTok", "engine": "WKWebView", "click_ids": ["ttclid", "utm_source"], "native_mitigation": "Open in Safari + Advanced Tracking Protection"},
+    {"platform": "Facebook", "ua_marker": "FBAN|FBAV", "engine": "WKWebView", "click_ids": ["fbclid"], "native_mitigation": "WebKit Content Blocker + link parameter stripping"},
+    {"platform": "X / Twitter", "ua_marker": "Twitter", "engine": "SFSafariViewController", "click_ids": ["twclid", "s", "t"], "native_mitigation": "iOS 27 Link Tracking Protection + WebKit rules"},
+    {"platform": "Open Guest Wi-Fi", "ua_marker": "All iOS Apps", "engine": "System Network", "click_ids": [], "native_mitigation": "Kernel AES-256 IKEv2 VPN tunnel"}
+  ]
+}
