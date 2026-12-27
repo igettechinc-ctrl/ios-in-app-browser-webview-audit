@@ -1,0 +1,6 @@
+platform,ua_marker,engine,click_ids,native_mitigation
+Instagram,Instagram,WKWebView,igshid|fbclid,Open in Safari + Web/In-App Tracker Content Blocker
+TikTok,Bytedance|TikTok,WKWebView,ttclid|utm_source,Open in Safari + Advanced Tracking Protection
+Facebook,FBAN|FBAV,WKWebView,fbclid,WebKit Content Blocker + link parameter stripping
+X / Twitter,Twitter,SFSafariViewController,twclid|s|t,iOS 27 Link Tracking Protection + WebKit rules
+Open Guest Wi-Fi,All iOS Apps,System Network,,Kernel AES-256 IKEv2 VPN tunnel
